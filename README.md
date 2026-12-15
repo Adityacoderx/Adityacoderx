@@ -1,4 +1,4 @@
-<a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./assets/neural-skyline.gif" width="100%" alt="Aditya Nadhediya, full stack and AI developer from Bikaner, India. Java, backend and machine learning. Open my portfolio."></a>
+<a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./neural-skyline.svg" width="100%" alt="Aditya Nadhediya, full stack and AI developer from Bikaner, India. Java, backend and machine learning. Open my portfolio."></a>
 
 <p align="center">
   <a href="https://aditya-nadhediya-personalportfolio.netlify.app">Portfolio ›</a> &nbsp; · &nbsp;

@@ -1,33 +1,24 @@
 <a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./neural-skyline.svg" width="100%" alt="Aditya Nadhediya, full stack and AI developer from Bikaner, India. Java, backend and machine learning. Open my portfolio."></a>
 
 <p align="center">
-  <a href="https://aditya-nadhediya-personalportfolio.netlify.app">Portfolio ›</a> &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/adityanadhediya">LinkedIn ›</a> &nbsp; · &nbsp;
-  <a href="mailto:adityanadhediya1753@gmail.com">Email me ›</a>
+  <a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./showcase/site.svg" width="29%" alt="Portfolio"></a> 
+  <a href="https://linkedin.com/in/adityanadhediya"><img src="./showcase/linkedin.svg" width="29%" alt="LinkedIn"></a> 
+  <a href="mailto:adityanadhediya1753@gmail.com"><img src="./showcase/email.svg" width="29%" alt="Email me"></a>
 </p>
 
 I’m **Aditya**, a computer science student at **Bikaner Technical University** (2028). I build backend APIs and computer vision tools. Two projects I’d love to show you turn traffic records into a patrol route and hand gestures into speech.
 
-## Selected work
+<h2><img src="./showcase/projects.svg" width="100%" alt="Selected work"></h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://gridlock-sentinel.netlify.app"><img src="./assets/gridlock.svg" width="100%" alt="Gridlock Sentinel demo"></a>
+<h3><a href="https://gridlock-sentinel.netlify.app"><img src="./showcase/gridlock.svg" width="100%" alt="Gridlock Sentinel"></a></h3>
 
-### Gridlock Sentinel
-
-I mapped traffic violations, identified hotspots with Getis-Ord Gi★ and built an early-warning model that scored **0.94 ROC-AUC**. A nearest-neighbour search followed by 2-opt shortens patrol routes.
+I mapped 298,277 Bengaluru traffic violations, identified hotspots with Getis-Ord Gi* and built an early-warning model that scored **0.94 ROC-AUC**. A nearest-neighbour search followed by 2-opt shortens patrol routes.
 
 <code>Python</code> <code>scikit-learn</code> <code>Leaflet</code>
 
 [Live dashboard ›](https://gridlock-sentinel.netlify.app) · [Try Route Lab ›](https://aditya-nadhediya-personalportfolio.netlify.app/#lab)
 
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Adityacoderx/Aditya_Nadhediya_sign_language"><img src="./assets/vision.svg" width="100%" alt="ASL Recognition System source code"></a>
-
-### ASL Recognition System
+<h3><a href="https://github.com/Adityacoderx/Aditya_Nadhediya_sign_language"><img src="./showcase/asl.svg" width="100%" alt="ASL Recognition System"></a></h3>
 
 During my Microsoft × AICTE internship, I trained a CNN to recognize **44 gestures** with **90%+ accuracy**. OpenCV captures the gesture, and the app displays the predicted text and reads it aloud.
 
@@ -35,12 +26,7 @@ During my Microsoft × AICTE internship, I trained a CNN to recognize **44 gestu
 
 [Explore the code ›](https://github.com/Adityacoderx/Aditya_Nadhediya_sign_language)
 
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Location Intelligence Agent
+<h3><a href="https://github.com/Adityacoderx/google-mcp-examples"><img src="./showcase/location.svg" width="100%" alt="Location Intelligence Agent"></a></h3>
 
 I connected BigQuery and Google Maps through MCP so an AI agent could compare potential business locations using foot traffic. Built during the Google × GeeksforGeeks workshop.
 
@@ -48,10 +34,7 @@ I connected BigQuery and Google Maps through MCP so an AI agent could compare po
 
 [Explore the code ›](https://github.com/Adityacoderx/google-mcp-examples)
 
-</td>
-<td valign="top">
-
-### Personal Portfolio
+<h3><a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./showcase/portfolio.svg" width="100%" alt="Personal Portfolio"></a></h3>
 
 I turned the routing algorithm from Gridlock Sentinel into a miniature delivery island. Change seven stops, watch the van move and compare the distance before and after optimization.
 
@@ -59,19 +42,15 @@ I turned the routing algorithm from Gridlock Sentinel into a miniature delivery 
 
 [Visit the portfolio ›](https://aditya-nadhediya-personalportfolio.netlify.app)
 
-</td>
-</tr>
-</table>
-
-## Tech stack
+<h2><img src="./showcase/skills.svg" width="100%" alt="Tech stack"></h2>
 
 I use **Java** to practice data structures and algorithms (150+ LeetCode problems), **FastAPI** to build REST endpoints and **Python** to train models.
 
 <p align="center">
-<img src="./assets/stack0.svg" width="388" alt="Java FastAPI Python JavaScript">
-<img src="./assets/stack1.svg" width="388" alt="TensorFlow OpenCV scikit-learn GCP">
-<img src="./assets/stack2.svg" width="388" alt="AWS Azure Linux Git">
-<img src="./assets/stack3.svg" width="388" alt="HTML CSS GitHub VS Code">
+<img src="./assets/stack0.svg" width="376" alt="Java FastAPI Python JavaScript">
+<img src="./assets/stack1.svg" width="376" alt="TensorFlow OpenCV scikit-learn GCP">
+<img src="./assets/stack2.svg" width="376" alt="AWS Azure Linux Git">
+<img src="./assets/stack3.svg" width="376" alt="HTML CSS GitHub VS Code">
 </p>
 
 <details>
@@ -87,7 +66,7 @@ I use **Java** to practice data structures and algorithms (150+ LeetCode problem
 
 </details>
 
-## Competitions & credentials
+<h2><img src="./showcase/awards.svg" width="100%" alt="Competitions &amp; credentials"></h2>
 
 - **Amazon ML Challenge 2026** · Led Team Sun Thunders to the top 1,000 of 32,000+ teams. We matched duplicate business records across roughly 24 million entries.
 - **Flipkart Gridlock Hackathon 2.0** · Finalist with Gridlock Sentinel.
@@ -105,7 +84,7 @@ I use **Java** to practice data structures and algorithms (150+ LeetCode problem
 
 </details>
 
-## Contribution trail
+<h2><img src="./showcase/trail.svg" width="100%" alt="Contribution trail"></h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adityacoderx/Adityacoderx/output/github-snake-dark.svg">
@@ -114,5 +93,5 @@ I use **Java** to practice data structures and algorithms (150+ LeetCode problem
 
 ---
 
-<p align="center"><em>“I don’t wait for opportunity. I build toward it.”</em></p>
-<p align="center"><a href="mailto:adityanadhediya1753@gmail.com">adityanadhediya1753@gmail.com</a> &nbsp; · &nbsp; <a href="https://github.com/Adityacoderx/Adityacoderx/raw/HEAD/docs/index.html">Download the interactive skyline</a></p>
+<img src="./showcase/signature.svg" width="100%" alt="I don’t wait for opportunity. I build toward it.">
+<p align="center"><a href="mailto:adityanadhediya1753@gmail.com">adityanadhediya1753@gmail.com</a></p>

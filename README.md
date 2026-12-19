@@ -8,7 +8,7 @@
 
 I’m **Aditya**, a computer science student at **Bikaner Technical University** (2028). I build APIs with **Java and Spring Boot**. My AI projects turn hand gestures into speech and traffic records into shorter patrol routes.
 
-[Try Route Lab](https://aditya-nadhediya-personalportfolio.netlify.app/#lab) · [Animation source](./neural-v5/src/render.cjs) · [Repositories](https://github.com/Adityacoderx?tab=repositories)
+[Try Route Lab](https://aditya-nadhediya-personalportfolio.netlify.app/#lab) · [Repositories](https://github.com/Adityacoderx?tab=repositories)
 
 <h2><img src="./neural-v5/work.svg" width="100%" alt="Selected work"></h2>
 
@@ -42,11 +42,11 @@ During my Microsoft × AICTE internship, I expanded the training set to 2,400 sa
 
 [Explore the agent code](https://github.com/Adityacoderx/google-mcp-examples)
 
-<h3><a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./neural-v5/portfolio.svg" width="100%" alt="Interactive Three.js portfolio and Route Lab"></a></h3>
+<h3><a href="https://aditya-nadhediya-personalportfolio.netlify.app"><img src="./neural-v5/portfolio.svg" width="100%" alt="Interactive 3D portfolio and Route Lab"></a></h3>
 
 I turned the routing algorithm from Gridlock Sentinel into a miniature delivery island. Get a new set of **seven stops**, watch the van travel between them and compare the distance before and after optimization.
 
-<code>Three.js</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
+<code>JavaScript</code> <code>HTML</code> <code>CSS</code>
 
 [Visit my portfolio](https://aditya-nadhediya-personalportfolio.netlify.app)
 
@@ -73,7 +73,7 @@ I use **Java 21 and Spring Boot** for REST APIs, PostgreSQL for relational data 
 | **Machine learning** | Python · TensorFlow · Keras · scikit-learn · LightGBM · OpenCV · pandas · NumPy |
 | **Agents** | Google ADK · MCP · Google Maps APIs |
 | **Cloud & DevSecOps** | AWS EC2 and IAM · Google Cloud · Azure · Linux · CI/CD · Docker |
-| **Web & tooling** | JavaScript · Three.js · Leaflet · HTML · CSS · Git · GitHub · Maven · Postman · Swagger |
+| **Web & tooling** | JavaScript · Leaflet · HTML · CSS · Git · GitHub · Maven · Postman · Swagger |
 
 </details>
 
